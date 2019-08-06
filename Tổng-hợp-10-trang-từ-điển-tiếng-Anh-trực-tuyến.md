@@ -52,5 +52,6 @@ Từ điển Cồ Việt đã quá nổi tiếng với nhiều người. Đặc 
 
 ***
 * [Cách phát âm 44 âm tiếng Anh](https://www.reddit.com/user/liabiavn/comments/cl15m3/c%C3%A1ch_ph%C3%A1t_%C3%A2m_44_%C3%A2m_trong_ti%E1%BA%BFng_anh/)
+* [Số đếm trong tiếng Anh](https://www.behance.net/gallery/83693487/S-dm-trong-ting-Anh)
 
 Trên đây là tổng hợp những từ điển tiếng Anh nổi tiếng và tiện ích nhất dành cho các bạn mới bắt đầu trên con đường chinh phục ngôn ngữ Anh. Bạn cũng có thể kết hợp tra cứu từ điển và học các video hướng dẫn của [LIABIA](https://liabia.com/) trên các kênh youtube hoặc web chính thức. Chúc bạn nâng cao trình độ tiếng Anh của mình mỗi ngày nhé.

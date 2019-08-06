@@ -1,8 +1,8 @@
 [Số thứ tự](https://liabia.com/kien-thuc/so-thu-tu-trong-tieng-anh/) chính là một phần không thể thiếu trong tiếng Anh. Việc sử dụng thứ tự trong văn nói và văn viết là rất quan trọng. Bạn hãy ghi nhớ thật kỹ vì nó sẽ giúp bạn rất nhiều trong việc ghi nhớ số thứ tự đó. Hãy cùng [LiaBia](https://liabia.com/) tìm hiểu đầy đủ về các yếu tố cơ bản của số thứ tự trong tiếng Anh nhé.
-1 – Cách đọc và viết số thứ tự
+## 1 – Cách đọc và viết số thứ tự
 Về căn bản, số thứ tự trong tiếng Anh sẽ có cách viết theo cấu trúc dưới đây
 
-“Số thứ tự = số đếm + th”
+### “Số thứ tự = số đếm + th”
 Ví dụ:
 
 6th: sixth
@@ -23,18 +23,18 @@ Những số kết thúc bằng 9 như 9th, 29th, 39th,… được viết là n
 
 Những số tròn chục và kết thúc bằng ‘ty’ như twenty, thirty,…khi được chuyển sang số thứ tự sẽ bỏ ‘y’, thay bằng ‘ie’ và thêm ‘th’: twentieth, thirtieth,…
 
-2 – Những trường hợp thường hay sử dụng số thứ tự:
-Khi bạn muốn diễn tả một vị trí, thứ hạng nào đó:
+## 2 – Những trường hợp thường hay sử dụng số thứ tự:
+### Khi bạn muốn diễn tả một vị trí, thứ hạng nào đó:
 Ví dụ: You are the first one that I have called for help
 
 (Bạn chính là người đầu tiên mà tôi gọi điện nhờ giúp đỡ.)
 
-Khi bạn muốn diễn tả vị trí tầng của một tòa nhà
+### Khi bạn muốn diễn tả vị trí tầng của một tòa nhà
 Ví dụ: I live on the ninth floor.
 
 (Tôi sống ở tầng 9.)
 
-Khi bạn muốn mô tả ngày trong tháng
+### Khi bạn muốn mô tả ngày trong tháng
 Ví dụ: She celebrated her fifteenth birthday in a luxury restaurant.
 
 (Cô ta đã kỉ niệm sinh nhật tuổi 15 của mình trong một nhà hàng sang trọng.)
